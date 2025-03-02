@@ -31,7 +31,7 @@ This expense tracker is a full-stack web application built using Spring Boot and
 ## Tech Stack
 
 ### Backend
-- **Java 23.0.1** - Core programming language
+- **Java 17** - Core programming language
 - **Spring Boot 3.4.2** - Application framework
 - **Spring Security** - Authentication and security
 - **Spring Data JPA** - Data persistence
