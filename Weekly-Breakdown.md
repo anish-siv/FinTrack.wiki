@@ -1,4 +1,5 @@
 ## Project Timeline Overview
+_(subject to change upon project progression)_
 
 ### Week 1 ✓ (Completed)
 #### Basic Setup & Configuration
@@ -83,7 +84,3 @@
 - Email service integration
 - System optimization
 - Enhanced user experience
-
-## API Endpoints
-
-### Authentication Endpoints
