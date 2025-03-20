@@ -33,13 +33,13 @@ _(Subject to change upon project progression)_
 
 ---
 
-## **Week 3 (Current)**
+## **Week 3 (Completed)**
 ### **Documentation & Planning**
-- ☐ Create system architecture diagrams  
-- ☐ Document API endpoints  
-- ☐ Plan future features  
-- ☐ Create test cases  
-- ☐ Review and refactor existing code  
+- ✓ Create system architecture diagrams  
+- ✓ Document API endpoints  
+- ✓ Plan future features  
+- ✓ Create test cases  
+- ✓ Review and refactor existing code  
 
 #### **Goals**
 - Complete project documentation  
@@ -49,13 +49,13 @@ _(Subject to change upon project progression)_
 
 ---
 
-## **Week 4 (Planned)**
+## **Week 4 (Complete)**
 ### **Categories & Testing**
-- ☐ Implement expense categories  
-- ☐ Add category management  
-- ☐ Create unit tests  
-- ☐ Add integration tests  
-- ☐ Implement test coverage reporting  
+- ✓ Implement expense categories  
+- ✓ Add category management  
+- ✓ Create unit tests  
+- ✓ Add integration tests  
+- ✓ Implement test coverage reporting  
 
 #### **Technical Goals**
 - Category CRUD operations  
